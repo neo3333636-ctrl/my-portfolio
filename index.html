@@ -489,6 +489,9 @@
         .collab-card p { color: #9ca3af; line-height: 1.8; font-size: 15px; }
         @media (min-width: 1024px) { .collab-card p { font-size: 17px; } }
 
+        /* 英文區塊標題下方的中文補充：字級跟著英文，字距統一 */
+        .eyebrow-zh { display: block; margin-top: 0.6em; letter-spacing: 0.3em; }
+
         .deck-hint { font-size: 14px; color: #9ca3af; font-weight: 300; }
         /* 手機是橫向卡片列，要先講「可以滑」 */
         @media (min-width: 1024px) { .hint-swipe { display: none; } }
@@ -757,7 +760,7 @@
     <!-- 2. Brand Partnerships -->
     <section class="py-8 lg:py-12">
         <div class="max-w-7xl mx-auto px-6 reveal">
-            <h2 class="text-[10px] md:text-[13px] font-bold uppercase tracking-[0.3em] text-gray-400 mb-8 lg:mb-12 text-center">Brand Partnerships</h2>
+            <h2 class="text-[10px] md:text-[13px] font-bold uppercase tracking-[0.3em] text-gray-400 mb-8 lg:mb-12 text-center"><span class="block">Brand Partnerships</span><span class="eyebrow-zh">合作品牌</span></h2>
             <div class="flex flex-wrap justify-center gap-4 lg:gap-6">
                 <span class="brand-tag">Sony</span>
                 <span class="brand-tag">Travel blue</span>
@@ -784,7 +787,7 @@
     <!-- 3. Data & Audience（整合數據實證區） -->
     <section id="audience" class="pt-20 pb-24 lg:pt-28 lg:pb-32 border-t border-gray-100 bg-gray-50/40">
         <div class="max-w-7xl mx-auto px-6">
-            <h2 class="text-[10px] md:text-[13px] font-bold uppercase tracking-[0.3em] text-gray-400 mb-12 lg:mb-16 text-center">Data &amp; Audience</h2>
+            <h2 class="text-[10px] md:text-[13px] font-bold uppercase tracking-[0.3em] text-gray-400 mb-12 lg:mb-16 text-center"><span class="block">Data &amp; Audience</span><span class="eyebrow-zh">數據與受眾</span></h2>
 
             <!-- 頂部：四個關鍵數字 -->
             <div class="grid grid-cols-2 md:grid-cols-4 gap-y-10 gap-x-6 lg:gap-12 mb-20 lg:mb-28 reveal">
@@ -862,7 +865,7 @@
     <section id="services" class="max-w-7xl mx-auto px-6">
         <div class="grid lg:grid-cols-2 gap-16 lg:gap-24 items-start">
             <div class="reveal">
-                <h2 class="text-[10px] md:text-[13px] font-bold uppercase tracking-[0.3em] text-gray-400 mb-4 lg:mb-6">What I Do</h2>
+                <h2 class="text-[10px] md:text-[13px] font-bold uppercase tracking-[0.3em] text-gray-400 mb-4 lg:mb-6"><span class="block">What I Do</span><span class="eyebrow-zh">服務內容</span></h2>
                 <h3 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-10 lg:mb-14 tracking-tight">核心合作項目</h3>
                 <div class="space-y-6 lg:space-y-8">
                     <div class="service-card p-8 lg:p-10 glass hover:shadow-xl transition-all">
@@ -914,7 +917,7 @@
     <section id="works" class="py-24 lg:py-32 bg-gray-50/50">
         <div class="max-w-7xl mx-auto px-6">
             <div class="mb-4 lg:mb-8 reveal text-center">
-                <h2 class="text-[10px] md:text-[13px] font-bold uppercase tracking-[0.3em] text-gray-400 mb-4 lg:mb-6">Portfolio</h2>
+                <h2 class="text-[10px] md:text-[13px] font-bold uppercase tracking-[0.3em] text-gray-400 mb-4 lg:mb-6"><span class="block">Portfolio</span><span class="eyebrow-zh">作品集</span></h2>
                 <h3 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-4 lg:mb-6">精選案例展示</h3>
                 <p class="deck-hint"><span class="hint-swipe">左右滑動瀏覽，</span>點卡片直接看原始影片</p>
             </div>
@@ -931,24 +934,24 @@
                     </div>
                 </a>
 
-                <a href="https://www.instagram.com/reel/DG5bAYSyNkl/" target="_blank" rel="noopener" class="deck-card" style="--i:1; --rot:-6deg; --dy:9px" aria-label="Travel Blue 旅行產品介紹 — 旅行配件">
-                    <div class="deck-media">
-                        <img src="cover-3.jpg" alt="Travel Blue 旅行產品介紹 — 旅行配件" loading="lazy" width="608" height="1080" onerror="this.src='https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=400&auto=format&fit=crop'">
-                        <span class="deck-play"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>觀看影片</span>
-                        <div class="deck-label">
-                            <span class="deck-brand">Travel Blue</span>
-                            <span class="deck-title">旅行配件介紹</span>
-                        </div>
-                    </div>
-                </a>
-
-                <a href="https://www.instagram.com/reel/DbvJjGbuurF/" target="_blank" rel="noopener" class="deck-card" style="--i:2; --rot:-4deg; --dy:4px" aria-label="CUPETIT 卡柏蒂精品甜點 中秋禮盒推薦">
+                <a href="https://www.instagram.com/reel/DbvJjGbuurF/" target="_blank" rel="noopener" class="deck-card" style="--i:1; --rot:-6deg; --dy:9px" aria-label="CUPETIT 卡柏蒂精品甜點 中秋禮盒推薦">
                     <div class="deck-media">
                         <img src="cover-6.jpg" alt="CUPETIT 卡柏蒂精品甜點 中秋禮盒推薦" loading="lazy" width="608" height="1080" onerror="this.src='https://images.unsplash.com/photo-1558961363-fa8fdf82db35?q=80&w=400&auto=format&fit=crop'">
                         <span class="deck-play"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>觀看影片</span>
                         <div class="deck-label">
                             <span class="deck-brand">CUPETIT</span>
                             <span class="deck-title">中秋禮盒推薦</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/reel/DeMT0wtOeec/" target="_blank" rel="noopener" class="deck-card" style="--i:2; --rot:-4deg; --dy:4px" aria-label="營養師輕食 保健食品開箱">
+                    <div class="deck-media">
+                        <img src="cover-13.jpg" alt="營養師輕食 保健食品開箱" loading="lazy" width="608" height="1080">
+                        <span class="deck-play"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>觀看影片</span>
+                        <div class="deck-label">
+                            <span class="deck-brand">營養師輕食</span>
+                            <span class="deck-title">保健食品開箱</span>
                         </div>
                     </div>
                 </a>
@@ -986,7 +989,18 @@
                     </div>
                 </a>
 
-                <a href="https://www.instagram.com/reel/DY61UwRvrnb/" target="_blank" rel="noopener" class="deck-card" style="--i:6; --rot:4deg; --dy:4px" aria-label="萬國滷味 美食分享 — 滷味">
+                <a href="https://www.instagram.com/reel/DdD4W03hGkH/" target="_blank" rel="noopener" class="deck-card" style="--i:6; --rot:4deg; --dy:4px" aria-label="JC TECH 刮鬍刀開箱">
+                    <div class="deck-media">
+                        <img src="cover-12.jpg" alt="JC TECH 刮鬍刀開箱" loading="lazy" width="608" height="1080">
+                        <span class="deck-play"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>觀看影片</span>
+                        <div class="deck-label">
+                            <span class="deck-brand">JC TECH</span>
+                            <span class="deck-title">刮鬍刀開箱</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/reel/DY61UwRvrnb/" target="_blank" rel="noopener" class="deck-card" style="--i:7; --rot:6deg; --dy:9px" aria-label="萬國滷味 美食分享 — 滷味">
                     <div class="deck-media">
                         <img src="cover-8.jpg" alt="萬國滷味 美食分享 — 滷味" loading="lazy" width="608" height="1080" onerror="this.src='https://images.unsplash.com/photo-1552611052-33e04de081de?q=80&w=400&auto=format&fit=crop'">
                         <span class="deck-play"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>觀看影片</span>
@@ -997,24 +1011,13 @@
                     </div>
                 </a>
 
-                <a href="https://www.instagram.com/p/DbP8lhwxVar/" target="_blank" rel="noopener" class="deck-card" style="--i:7; --rot:6deg; --dy:9px" aria-label="景點介紹 — 眠月線">
+                <a href="https://www.instagram.com/p/DbP8lhwxVar/" target="_blank" rel="noopener" class="deck-card" style="--i:8; --rot:8deg; --dy:16px" aria-label="景點介紹 — 眠月線">
                     <div class="deck-media">
                         <img src="cover-9.jpg" alt="景點介紹 — 眠月線" loading="lazy" width="608" height="1080" onerror="this.src='https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=400&auto=format&fit=crop'">
                         <span class="deck-play"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>觀看影片</span>
                         <div class="deck-label">
                             <span class="deck-brand">個人作品</span>
                             <span class="deck-title">眠月線</span>
-                        </div>
-                    </div>
-                </a>
-
-                <a href="https://www.instagram.com/reel/DG9qyaKyAFi/" target="_blank" rel="noopener" class="deck-card" style="--i:8; --rot:8deg; --dy:16px" aria-label="秘境探索 — 線西沙灘">
-                    <div class="deck-media">
-                        <img src="cover-1.jpg" alt="秘境探索 — 線西沙灘" loading="lazy" width="608" height="1080" onerror="this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=400&auto=format&fit=crop'">
-                        <span class="deck-play"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>觀看影片</span>
-                        <div class="deck-label">
-                            <span class="deck-brand">個人作品</span>
-                            <span class="deck-title">線西沙灘</span>
                         </div>
                     </div>
                 </a>
@@ -1025,7 +1028,7 @@
     <!-- 7. Own Project：陌生連結所 -->
     <section id="project" class="pt-20 pb-24 lg:pt-28 lg:pb-32 border-t border-gray-100">
         <div class="max-w-7xl mx-auto px-6">
-            <h2 class="text-[10px] md:text-[13px] font-bold uppercase tracking-[0.3em] text-gray-400 mb-12 lg:mb-16 text-center">Own Project</h2>
+            <h2 class="text-[10px] md:text-[13px] font-bold uppercase tracking-[0.3em] text-gray-400 mb-12 lg:mb-16 text-center"><span class="block">Own Project</span><span class="eyebrow-zh">自創品牌</span></h2>
 
             <!-- 上半：這是我自己從零做出來的 -->
             <div class="project-grid">
@@ -1116,7 +1119,7 @@
     <section id="library" class="py-24 lg:py-32 border-t border-gray-100 bg-gray-50/50">
         <div class="max-w-7xl mx-auto px-6">
             <div class="reveal">
-                <h3 class="text-[10px] lg:text-sm font-bold mb-12 lg:mb-20 text-center uppercase tracking-[0.4em] text-gray-400">Full Portfolio Library</h3>
+                <h3 class="text-[10px] lg:text-sm font-bold mb-12 lg:mb-20 text-center uppercase tracking-[0.4em] text-gray-400"><span class="block">Full Portfolio Library</span><span class="eyebrow-zh">完整作品庫</span></h3>
                 <div class="grid md:grid-cols-3 gap-12 lg:gap-20 max-w-7xl mx-auto">
                     <div>
                         <h4 class="text-base lg:text-lg font-bold mb-6 lg:mb-10 flex items-center gap-3 lg:gap-4">
@@ -1127,6 +1130,7 @@
                             <a href="https://www.instagram.com/reel/DZM6ZZbvgAY/" target="_blank" class="other-work-link">創作者包包分享 (MAKANELIC)</a>
                             <a href="https://www.instagram.com/reel/DOuthhxkSx7/" target="_blank" class="other-work-link">充氣幫浦開箱體驗</a>
                             <a href="https://www.instagram.com/p/DPi20wekatV/" target="_blank" class="other-work-link">共享汽車平台合作紀錄</a>
+                            <a href="https://www.instagram.com/reel/DG5bAYSyNkl/" target="_blank" class="other-work-link">Travel Blue 旅行配件介紹</a>
                         </div>
                     </div>
                     <div>
@@ -1137,7 +1141,6 @@
                             <a href="https://www.instagram.com/p/DOoBa0dkZf1/" target="_blank" class="other-work-link">質感無線耳機深度評測</a>
                             <a href="https://www.instagram.com/reel/DLkJO63ygx7/" target="_blank" class="other-work-link">機械鍵盤開箱與打字音分享</a>
                             <a href="https://www.instagram.com/reel/DJq_jmaRE2G/" target="_blank" class="other-work-link">仕高利達威士忌品飲紀實</a>
-                            <a href="https://www.instagram.com/reel/DdD4W03hGkH/" target="_blank" class="other-work-link">隨身刮鬍刀開箱</a>
                             <a href="https://www.instagram.com/p/DS4q2S4kZrD/" target="_blank" class="other-work-link">Sony 電競鍵盤開箱</a>
                         </div>
                     </div>
@@ -1148,6 +1151,7 @@
                         <div class="space-y-1">
                             <a href="https://www.instagram.com/p/DMAFzP1Sz0T/" target="_blank" class="other-work-link">海外獨旅生活 Vlog</a>
                             <a href="https://www.instagram.com/p/DPEA5QBkV5d/" target="_blank" class="other-work-link">渋谷街頭攝影系列作品</a>
+                            <a href="https://www.instagram.com/reel/DG9qyaKyAFi/" target="_blank" class="other-work-link">彰化秘境：線西沙灘</a>
                             <a href="https://www.instagram.com/neo_photo_roto/" target="_blank" class="other-work-link font-bold text-black border-b-2 border-black inline-block mt-4 lg:mt-6">攝影帳號：@neo_photo_roto</a>
                         </div>
                     </div>
@@ -1160,7 +1164,7 @@
     <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 mb-32 lg:mb-48 text-center reveal">
         <div class="glass-dark text-white p-12 sm:p-20 md:p-36 rounded-[3rem] md:rounded-[5rem] relative overflow-hidden shadow-2xl">
             <div class="relative z-10">
-                <span class="text-[9px] md:text-[12px] font-bold uppercase tracking-[0.6em] text-gray-500 mb-8 lg:mb-12 block">Let's Connect</span>
+                <span class="text-[9px] md:text-[12px] font-bold uppercase tracking-[0.6em] text-gray-500 mb-8 lg:mb-12 block"><span class="block">Let's Connect</span><span class="eyebrow-zh">聯絡合作</span></span>
                 
                 <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-8 lg:mb-12 tracking-tighter leading-[1.2] lg:leading-[1.1]">
                     不如直接聊聊？
