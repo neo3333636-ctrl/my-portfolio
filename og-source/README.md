@@ -28,3 +28,7 @@ sips -s format jpeg -s formatOptions 90 /tmp/og.png --out og-cover.jpg
 - 尺寸固定 **1200 × 630**，是 Open Graph 標準比例（1.91:1），不要改。
 - `index.html` 的 `og:image` 必須寫**絕對網址**，相對路徑會讓 LINE / Facebook 抓不到圖。
 - 換圖後平台會有快取，用 [Facebook 分享偵錯工具](https://developers.facebook.com/tools/debug/) 重新抓取，或在網址後面加 `?v=2` 強制更新。
+
+## 2026-12 改版
+
+`og-dark.html` 改成跟新版網站首屏同一套樣子（暖黑底、Neo＋頭貼、IG 最高數據、右側 B 版封面牆，圖片讀 `../covers/`）。截圖指令同上，加 `--virtual-time-budget=8000` 等 Google Fonts 載入。`index.html` 的 og:image 網址加了 `?v=2` 讓平台重抓；下次換圖改成 `?v=3`。`og-light.html` 還是舊版樣式。
